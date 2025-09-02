@@ -1,0 +1,104 @@
+@use '../../main-page/css/variables' as v;
+@use '../../main-page/css/mixins' as m;
+
+body {
+  background-color: v.$additional-pages-bg;
+}
+
+main {
+  width: 100vw;
+  height: auto;
+  margin: 15vh auto;
+}
+
+.sign-in-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5vh;
+}
+
+.sign-in-input-wrapper label {
+    font-size: 1vw;
+}
+
+.sign-in-input-wrapper p {
+    font-size: 0.8vw;
+}
+
+.sign-in-heading {
+    font-size: 1.7vw;
+    text-align: center;
+}
+
+.login-wrapper, .password-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 1.2vh;
+}
+
+.inputs {
+    width: 21vw;
+    height: 3vh;
+    border: none;
+}
+
+.forgot-pw {
+  color: v.$forgot-pw-color;
+  margin-top: 0.5vh;
+  cursor: pointer;
+}
+
+#forgot-pw-link {
+    text-decoration: none;
+}
+
+.birthday-options select{
+    width: 7vw;
+}
+
+.sign-up-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 3px;
+    margin-top: 10vw;
+}
+
+.sign-up-input-wrapper p{
+  font-size: 1.2vw;
+  color: #999999;
+}
+
+.sign-in-btn, .sign-up-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: v.$btn-color;
+  font-size: 1.7vw;
+  font-weight: 550;
+  background-color: v.$cta-bg;
+  border: none;
+  border-radius: 1vh;
+  width: auto;
+  height: 7vh;
+  margin: 0 auto;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+.sign-in-btn:hover, .sign-up-btn:hover {
+  background-color: v.$cta-hover-bg;
+}
+
+.sign-up-btn {
+  background-color: lighten(v.$cta-bg, 10%);
+}
+
+.sign-in-btn:hover, .sign-up-btn:hover {
+  background-color: lighten(v.$cta-hover-bg, 10%);
+}
+
+#sign-in-btn {
+    margin-top: 3vh;
+}

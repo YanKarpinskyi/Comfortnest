@@ -4,20 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Comfortnést</title>
-    <link rel="stylesheet" href="main-page/css/main-page.css">
+    <link rel="stylesheet" href="./main-css/main.css">
+    <link rel="stylesheet" href="./main-page/css/main-page.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <img src="main-page/img/Comfortnést.png" alt="logo" class="logo">
+        <a href="../index.html"><img src="./main-page/img/Comfortnést.png" alt="logo" class="logo"></a>
         <div class="header-nav">
-            <img src="main-page/img/sign-in-icon.png" alt="sign-in-icon" class="sign-in-icon">
-            <p>Вхід</p>
-            <img src="main-page/img/cart-icon.png" alt="cart-icon" class="cart-icon">
-            <img src="main-page/img/fav-icon.png" alt="fav-icon" class="fav-icon">
-            <img src="main-page/img/lang-icon.png" alt="lang-icon" class="lang-icon">
+            <a href="./profile/profile.html"><img src="./main-page/img/sign-in-icon.png" alt="sign-in-icon" class="sign-in-icon" id="sign-in-icon"></a>
+            <a href="./signInUp/sign-in.html" class="header-links"><p>Вхід</p></a>
+            <a href="./cart/cart.html"><img src="./main-page/img/cart-icon.png" alt="cart-icon" class="cart-icon" id="cart-icon"></a>
+            <a href="./favourites/fav.html"><img src="./main-page/img/fav-icon.png" alt="fav-icon" class="fav-icon" id="fav-icon"></a>
+            <img src="./main-page/img/lang-icon.png" alt="lang-icon" class="lang-icon">
         </div>
         <hr class="header-line">
     </header>
@@ -35,35 +36,35 @@
                 <div class="cat-menu">
                     <ul>
                         <li>
-                            <img src="main-page/img/beds-mattresses.png" alt="beds-mattresses" class="categories-icons">
+                            <img src="./main-page/img/beds-mattresses.png" alt="beds-mattresses" class="categories-icons">
                             Ліжка та матраци
                         </li>
                         <li>
-                            <img src="main-page/img/mirrors.png" alt="mirrors" class="categories-icons">
+                            <img src="./main-page/img/mirrors.png" alt="mirrors" class="categories-icons">
                             Дзеркала
                         </li>
                         <li>
-                            <img src="main-page/img/kitchen.png" alt="kitchen" class="categories-icons">
+                            <img src="./main-page/img/kitchen.png" alt="kitchen" class="categories-icons">
                             Кухня
                         </li>
                         <li>
-                            <img src="main-page/img/cabinets-shelves.png" alt="cabinets-shelves" class="categories-icons">
+                            <img src="./main-page/img/cabinets-shelves.png" alt="cabinets-shelves" class="categories-icons">
                             Шафи та полиці
                         </li>
                         <li>
-                            <img src="main-page/img/upholstered-furn.png" alt="upholstered-furn" class="categories-icons">
+                            <img src="./main-page/img/upholstered-furn.png" alt="upholstered-furn" class="categories-icons">
                             М’які меблі
                         </li>
                         <li>
-                            <img src="main-page/img/hard-furn.png" alt="hard-furn" class="categories-icons">
+                            <img src="./main-page/img/hard-furn.png" alt="hard-furn" class="categories-icons">
                             Тверді меблі
                         </li>
                         <li>
-                            <img src="main-page/img/decor.png" alt="decor" class="categories-icons">
+                            <img src="./main-page/img/decor.png" alt="decor" class="categories-icons">
                             Декор
                         </li>
                         <li>
-                            <img src="main-page/img/for-garden.png" alt="for-garden" class="categories-icons">
+                            <img src="./main-page/img/for-garden.png" alt="for-garden" class="categories-icons">
                             Для саду
                         </li>
                     </ul>
@@ -71,16 +72,16 @@
             </div>
             <div class="search-line">
                 <input type="search" name="search-input" id="search-input" placeholder="Введіть назву товару або ID">
-                <button class="search-btn"><img src="main-page/img/search.png" alt="search-icon" class="search-icon"></button>
+                <button class="search-btn"><img src="./main-page/img/search.png" alt="search-icon" class="search-icon"></button>
             </div>
         </div>
         <div class="cards-wrapper">
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Крісло GT Racer"
-                data-img="main-pagemain-page/img/racer-chair.png"
-                data-images="main-page/img/racer-chair.png,main-page/img/racer-chair-2.png,main-page/img/racer-chair-3.png"
-                data-price="10 399 грн"
+                data-img="../main-page/img/racer-chair.png"
+                data-images="../main-page/img/racer-chair.png,../main-page/img/racer-chair-2.png,../main-page/img/racer-chair-3.png"
+                data-price="10399 грн"
                 data-style="Модерн"
                 data-color="Сірий"
                 data-materials="Мікрофібра, Бук, Пінополіуретан, Метал"
@@ -89,19 +90,19 @@
                 data-heights="45,50,55"
                 data-type="крісло">
                 <p class="promo-price">10 399 грн</p>
-                <img src="main-page/img/racer-chair.png" alt="ware-img" class="ware-img" id="racer-chair-img">
+                <img src="./main-page/img/racer-chair.png" alt="ware-img" class="ware-img" id="racer-chair-img">
                 <div class="ware-card-info">
                     <p class="ware-name">Крісло GT Racer</p>
                     <div class="promo-ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/part-of-star.png" alt="part-of-star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/part-of-star.png" alt="part-of-star" class="star">
                             <p class="grade">4,3</p>
                         </div>
-                        <img src="main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
@@ -109,7 +110,8 @@
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Ковдра шовкова"
-                data-img="..main-page/img/silk-blanket.png"
+                data-img="../main-page/img/silk-blanket.png"
+                data-images="../main-page/img/silk-blanket.png,../main-page/img/silk-blanket-2.png,../main-page/img/silk-blanket-3.png"
                 data-price="8 999 грн"
                 data-style="Модерн"
                 data-color="Білий"
@@ -119,27 +121,28 @@
                 data-heights="7"
                 data-type="ковдра">
                 <p class="promo-price">8 999 грн</p>
-                <img src="main-page/img/silk-blanket.png" alt="silk-blanket-img" class="ware-img" id="silk-blanket-img">
+                <img src="./main-page/img/silk-blanket.png" alt="silk-blanket-img" class="ware-img" id="silk-blanket-img">
                 <div class="ware-card-info">
                     <p class="ware-name">Ковдра шовкова</p>
                     <div class="promo-ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
                             <p class="grade int-grade" id="silk-blanket-grade">5</p>
                         </div>
-                        <img src="main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Комод Бостон"
-                data-img="main-page/img/dresser-boston.png"
-                data-price="4 999 грн"
+                data-img="../main-page/img/dresser-boston.png"
+                data-images="../main-page/img/dresser-boston.png,../main-page/img/dresser-boston-2.png,../main-page/img/dresser-boston-3.png"
+                data-price="4999 грн"
                 data-style="Модерн"
                 data-color="Білий"
                 data-materials="Дерево, Метал"
@@ -147,26 +150,27 @@
                 data-widths="76,86,96"
                 data-heights="40,50,60"
                 data-type="комод">
-                <img src="main-page/img/dresser-boston.png" alt="dresser-boston-img" class="ware-img" id="dresser-boston-img">
+                <img src="./main-page/img/dresser-boston.png" alt="dresser-boston-img" class="ware-img" id="dresser-boston-img">
                 <div class="ware-card-info">
                     <p class="ware-name">Комод Бостон</p>
                     <p class="price">4 999 грн</p>
                     <div class="ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
                             <p class="grade int-grade">4</p>
                         </div>
-                        <img src="main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Крісло Вінтаж"
-                data-img="main-page/img/vintage-armchair.png"
+                data-img="../main-page/img/vintage-armchair.png"
+                data-images="../main-page/img/vintage-armchair.png,../main-page/img/vintage-armchair-2.png,../main-page/img/vintage-armchair-3.png"
                 data-price="1 099 грн"
                 data-style="Вінтаж"
                 data-color="Коричневий"
@@ -175,25 +179,26 @@
                 data-widths="45,50,55"
                 data-heights="45,50,55"
                 data-type="крісло">
-                <img src="main-page/img/vintage-armchair.png" alt="vintage-armchair-img" class="ware-img" id="vintage-armchair-img">
+                <img src="./main-page/img/vintage-armchair.png" alt="vintage-armchair-img" class="ware-img" id="vintage-armchair-img">
                 <div class="ware-card-info">
                     <p class="ware-name">Крісло Вінтаж</p>
                     <p class="price">1 099 грн</p>
                     <div class="ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
                             <p class="grade">3</p>
                         </div>
-                        <img src="/main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Спальня Ніколь"
-                data-img="main-page/img/nikol-bedroom.png"
+                data-img="../main-page/img/nikol-bedroom.png"
+                data-images="../main-page/img/nikol-bedroom.png"
                 data-price="12 199 грн"
                 data-style="Модерн"
                 data-color="Коричневий"
@@ -202,26 +207,27 @@
                 data-widths="140,205,215"
                 data-heights="20,30,40"
                 data-type="ліжко">
-                <img src="main-page/img/nikol-bedroom.png" alt="nikol-bedroom-img" class="ware-img" id="nikol-bedroom-img">
+                <img src="./main-page/img/nikol-bedroom.png" alt="nikol-bedroom-img" class="ware-img" id="nikol-bedroom-img">
                 <div class="ware-card-info">
                     <p class="ware-name">Спальня Ніколь</p>
                     <p class="price">12 199 грн</p>
                     <div class="ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
                             <p class="grade">4</p>
                         </div>
-                        <img src="/main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Пуф Шоні"
-                data-img="main-page/img/shawnee-pouf.png"
+                data-img="../main-page/img/shawnee-pouf.png"
+                data-images="../main-page/img/shawnee-pouf.png"
                 data-price="4 499 грн"
                 data-style="Модерн"
                 data-color="Сірий"
@@ -230,27 +236,28 @@
                 data-widths="45,50,55"
                 data-heights="45,50,55"
                 data-type="пуф">
-                <img src="main-page/img/shawnee-pouf.png" alt="shawnee-pouf-img" class="ware-img" id="shawnee-pouf-img">
+                <img src="./main-page/img/shawnee-pouf.png" alt="shawnee-pouf-img" class="ware-img" id="shawnee-pouf-img">
                 <div class="ware-card-info">
                     <p class="ware-name">Пуф Шоні</p>
                     <p class="price">4 499 грн</p>
                     <div class="ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
                             <p class="grade">5</p>
                         </div>
-                        <img src="main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Шафа Ніколь"
-                data-img="main-page/img/nikol-cabinet.png"
+                data-img="../main-page/img/gelar-cabinet.png"
+                data-images="../main-page/img/gelar-cabinet.png,../main-page/img/gelar-cabinet-2.png,../main-page/img/gelar-cabinet-3.png"
                 data-price="8 999 грн"
                 data-style="Модерн"
                 data-color="Коричневий, темно-сірий"
@@ -259,55 +266,57 @@
                 data-widths="45,65,75"
                 data-heights="200,220"
                 data-type="шафа">
-                <img src="main-page/img/nikol-cabinet.png" alt="nikol-cabinet-img" class="ware-img" id="nikol-cabinet-img">
+                <img src="./main-page/img/gelar-cabinet.png" alt="gelar-cabinet-img" class="ware-img" id="gelar-cabinet-img">
                 <div class="ware-card-info">
-                    <p class="ware-name">Шафа Ніколь</p>
+                    <p class="ware-name">Шафа Гелар</p>
                     <p class="price">8 999 грн</p>
                     <div class="ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/half-star.png" alt="half-star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/half-star.png" alt="half-star" class="star">
                             <p class="grade">4,5</p>
                         </div>
-                        <img src="main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
             <div class="card"
                 onclick="openProductPage(this)"
-                data-name="Стіл письмовий"
-                data-img="main-page/img/desk.png"
+                data-name="Стіл письмовий з підставкою"
+                data-img="../main-page/img/desk.png"
+                data-images="../main-page/img/desk.png,../main-page/img/desk-2.png,../main-page/img/desk-3.png"
                 data-price="8 999 грн"
                 data-style="Модерн"
-                data-color="Світло-сірий"
+                data-color="Світло-коричневий"
                 data-materials="Дерево"
                 data-lengths="200,220"
                 data-widths="65,75"
                 data-heights="120, 150, 170"
                 data-type="стіл">
-                <img src="main-page/img/desk.png" alt="desk-img" class="ware-img" id="desk-img">
+                <img src="./main-page/img/desk.png" alt="desk-img" class="ware-img" id="desk-img">
                 <div class="ware-card-info">
-                    <p class="ware-name">Стіл письмовий</p>
+                    <p class="ware-name">Стіл письмовий з підставкою</p>
                     <p class="price">8 999 грн</p>
                     <div class="ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
                             <p class="grade">4</p>
                         </div>
-                        <img src="main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Диван кутовий"
-                data-img="main-page/img/corner-sofa.png"
+                data-img="../main-page/img/corner-sofa.png"
+                data-images="../main-page/img/corner-sofa.png,../main-page/img/corner-sofa-2.png,../main-page/img/corner-sofa-3.png"
                 data-price="12 999 грн"
                 data-style="Модерн"
                 data-color="Сірий"
@@ -316,27 +325,28 @@
                 data-widths="70,80"
                 data-heights="40,45"
                 data-type="диван">
-                <img src="main-page/img/corner-sofa.png" alt="corner-sofa-img" class="ware-img" id="corner-sofa-img">
+                <img src="./main-page/img/corner-sofa.png" alt="corner-sofa-img" class="ware-img" id="corner-sofa-img">
                 <div class="ware-card-info">
                     <p class="ware-name">Диван кутовий</p>
                     <p class="price">12 999 грн</p>
                     <div class="ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
                             <p class="grade">5</p>
                         </div>
-                        <img src="main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
             <div class="card"
                 onclick="openProductPage(this)"
                 data-name="Кухня пряма"
-                data-img="main-page/img/straight-kitchen.png"
+                data-img="../main-page/img/straight-kitchen.png"
+                data-images="../main-page/img/straight-kitchen.png,../main-page/img/straight-kitchen-2.png,../main-page/img/straight-kitchen-3.png"
                 data-price="19 999 грн"
                 data-style="Модерн"
                 data-color="Білий"
@@ -345,20 +355,20 @@
                 data-widths="45, 55, 65"
                 data-heights="300"
                 data-type="кухня">
-                <img src="main-page/img/straight-kitchen.png" alt="straight-kitchen-img" class="ware-img" id="straight-kitchen-img">
+                <img src="./main-page/img/straight-kitchen.png" alt="straight-kitchen-img" class="ware-img" id="straight-kitchen-img">
                 <div class="ware-card-info">
                     <p class="ware-name">Кухня пряма</p>
                     <p class="price">19 999 грн</p>
                     <div class="ware-card-descr">
                         <div class="rating">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
-                            <img src="main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
+                            <img src="./main-page/img/star.png" alt="rating star" class="star">
                             <p class="grade">5</p>
                         </div>
-                        <img src="/main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
+                        <img src="./main-page/img/fav-icon-default.png" alt="fav-icon" class="fav-icon-card">
                     </div>
                 </div>
             </div>
@@ -366,7 +376,7 @@
         <div class="chatbot">
             <div class="chatbot-content">
                 <div class="chatbot-header">
-                    <img src="main-page/img/chatbot-icon.png" alt="chatbot-icon" class="chatbot-icon">
+                    <img src="./main-page/img/chatbot-icon.png" alt="chatbot-icon" class="chatbot-icon">
                     <h2 id="chatbot-heading">Привіт👋 Я – чат-бот підтримки.</h2>
                 </div>
                 <p id="chatbot-descr">Якщо в тебе виникли питання, можеш до мене звертатися.<br>Я залюбки допоможу!</p>
@@ -377,18 +387,18 @@
     <footer>
         <div class="refs">
             <ul>
-                <li>ПОШИРЕНІ ЗАПИТАННЯ</li>
-                <li>ПОЛІТИКА КОНФІДЕНЦІЙНОСТІ</li>
-                <li>ПОЛІТИКА ДОСТАВКИ</li>
+                <li><a href="./faq/faq.html" class="footer-link">ПОШИРЕНІ ЗАПИТАННЯ</a></li>
+                <li><a href="./policies/privacy-pol.html" class="footer-link">ПОЛІТИКА КОНФІДЕНЦІЙНОСТІ</a></li>
+                <li><a href="./policies/delivery-pol.html" class="footer-link">ПОЛІТИКА ДОСТАВКИ</a></li>
             </ul>
         </div>
         <div class="networks">
             <div class="networks-content">
                 <p>Ми у соцмережах:</p>
                 <div class="netw-icons-wrapper">
-                    <img src="main-page/img/x.png" alt="x" class="network-icon">
-                    <img src="main-page/img/inst.png" alt="inst" class="network-icon">
-                    <img src="main-page/img/facebook.png" alt="facebook" class="network-icon">
+                    <img src="./main-page/img/x.png" alt="x" class="network-icon">
+                    <img src="./main-page/img/inst.png" alt="inst" class="network-icon">
+                    <img src="./main-page/img/facebook.png" alt="facebook" class="network-icon">
                 </div>
             </div>
         </div>
@@ -396,19 +406,19 @@
             <div class="contacts-content">
                 <p class="contacts-heading">Контактна інформація:</p>
                 <div class="kyivstar">
-                    <img src="main-page/img/kyivstar.png" alt="kyivstar" class="operator-icon">
+                    <img src="./main-page/img/kyivstar.png" alt="kyivstar" class="operator-icon">
                     <p>(+38)068-926-58-32</p>
                 </div>
                 <div class="vodafone">
-                    <img src="main-page/img/vodafone.png" alt="vodafone" class="operator-icon">
+                    <img src="./main-page/img/vodafone.png" alt="vodafone" class="operator-icon">
                     <p>(+38)050-123-55-33</p>
                 </div>
                 <div class="lifecell">
-                    <img src="main-page/img/lifecell.png" alt="lifecell" class="operator-icon">
+                    <img src="./main-page/img/lifecell.png" alt="lifecell" class="operator-icon">
                     <p>(+38)063-675-73-55</p>
                 </div>
                 <div class="map-point-wrapper">
-                    <img src="main-page/img/map-point.png" alt="map-point" class="map-point">
+                    <img src="./main-page/img/map-point.png" alt="map-point" class="map-point">
                     <p>М. Київ, проспект Тараса Шевченка, 77б (ГОЛОВНИЙ ОФІС)</p>
                 </div>
             </div>
@@ -416,11 +426,11 @@
         <div class="partners">
             <p>Наші партнери:</p>
             <div class="partners-icons">
-                <img src="main-page/img/loft-buro.png" alt="loft-buro" class="partners-icon">
-                <img src="main-page/img/gerbor.png" alt="gerbor" class="partners-icon">
-                <img src="main-page/img/divanoff.png" alt="divanoff" class="partners-icon">
-                <img src="main-page/img/svoya.png" alt="svoya" class="partners-icon">
-                <img src="main-page/img/pack-group.png" alt="pack-group" class="partners-icon">                
+                <img src="./main-page/img/loft-buro.png" alt="loft-buro" class="partners-icon">
+                <img src="./main-page/img/gerbor.png" alt="gerbor" class="partners-icon">
+                <img src="./main-page/img/divanoff.png" alt="divanoff" class="partners-icon">
+                <img src="./main-page/img/svoya.png" alt="svoya" class="partners-icon">
+                <img src="./main-page/img/pack-group.png" alt="pack-group" class="partners-icon">                
             </div>
         </div>
         <div class="footer-bottom">
@@ -429,6 +439,5 @@
         </div>
     </footer>
 </body>
-<script src="main-page/js/main-page.js"></script>
+<script src="./main-page/js/main-page.js"></script>
 </html>
-

@@ -17,6 +17,12 @@ header {
     padding: 0 3vw;
 }
 
+.header-links {
+    text-decoration: none;
+    color: v.$text-color-def;
+    cursor: pointer;
+}
+
 .logo {
     @include m.adaptive-img(4vh);
 }
@@ -304,13 +310,12 @@ main {
     border: none;
     width: 20vw;
     height: 2vh;
-    margin-top: 15px;
-    margin-bottom: 18px;
+    margin: 4%;
 }
 
 #chatbot-input::placeholder {
     font-size: 0.7vw;
-    font-weight: 400;  
+    font-weight: 400;
 }
 
 footer {
@@ -329,6 +334,11 @@ footer {
 .refs {
     @include m.grid-area(1, 1);
     margin-top: 3vh;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: v.$text-color-def;
 }
 
 .refs ul {

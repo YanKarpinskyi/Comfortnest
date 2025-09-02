@@ -1,3 +1,7 @@
+body {
+  background-color: #F8F8F8;
+}
+
 header {
   display: flex;
   height: 10vh;
@@ -8,6 +12,12 @@ header {
   top: 0;
   z-index: 100;
   padding: 0 3vw;
+}
+
+.header-links {
+  text-decoration: none;
+  color: #000000;
+  cursor: pointer;
 }
 
 .logo {
@@ -70,7 +80,7 @@ main {
   padding-left: 1vw;
   font-size: 2vw;
   font-weight: bolder;
-  color: #fff;
+  color: #ffffff;
 }
 
 .cat-menu {
@@ -129,7 +139,7 @@ main {
   border-radius: 2px;
   transition: 0.3s;
   width: 100%;
-  background-color: #fff;
+  background-color: #ffffff;
 }
 
 .search-line {
@@ -307,8 +317,7 @@ main {
   border: none;
   width: 20vw;
   height: 2vh;
-  margin-top: 15px;
-  margin-bottom: 18px;
+  margin: 4%;
 }
 
 #chatbot-input::placeholder {
@@ -333,6 +342,11 @@ footer {
   grid-column: 1;
   grid-row: 1;
   margin-top: 3vh;
+}
+
+.footer-link {
+  text-decoration: none;
+  color: #000000;
 }
 
 .refs ul {

@@ -55,6 +55,7 @@ main {
 }
 
 #product-name {
+  font-size: 3.631vh;
   margin-left: 5vw;
 }
 
@@ -114,7 +115,7 @@ main {
   right: 10px;
 }
 
-.asd {
+.switch-el {
   display: block;
   z-index: 11;
 }
@@ -132,7 +133,7 @@ main {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background-color: #bbb;
+  background-color: #9A9A9A;
   cursor: pointer;
   transition: width 0.3s, height 0.3s;
 }
@@ -140,7 +141,7 @@ main {
 .indicator.active {
   width: 15px;
   height: 15px;
-  background-color: #fff;
+  background-color: #ffffff;
 }
 
 .reviews-wrapper {
@@ -153,7 +154,7 @@ main {
 }
 
 .reviews-header {
-  color: #2c1810;
+  color: #000000;
   font-size: 24px;
   font-weight: bold;
   margin-bottom: 20px;
@@ -180,13 +181,13 @@ main {
 
 .reviewer-name {
   font-weight: bold;
-  color: #2c1810;
+  color: #000000;
   margin-bottom: 5px;
   font-size: 16px;
 }
 
 .review-text {
-  color: #2c1810;
+  color: #000000;
   line-height: 1.4;
   font-size: 15px;
 }
@@ -209,18 +210,18 @@ main {
   border: none;
   background: transparent;
   font-size: 15px;
-  color: #6b5d4f;
+  color: #666;
   outline: none;
   font-family: inherit;
 }
 
 .review-input::placeholder {
-  color: #6b5d4f;
+  color: #666;
 }
 
 .submit-btn {
-  background-color: #8a7960;
-  color: #ffffff;
+  background-color: #666;
+  color: #fff;
   border: none;
   padding: 8px 16px;
   border-radius: 8px;
@@ -230,7 +231,50 @@ main {
 }
 
 .submit-btn:hover {
-  background-color: #756652;
+  background-color: #555;
+}
+
+.rating-section {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.rating-label {
+  color: #6b5d4f;
+  font-size: 14px;
+  align-content: center;
+  margin-right: 3px;
+}
+
+.star-rating {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+  align-content: center;
+  cursor: pointer;
+}
+
+.star {
+  font-size: 20px;
+  color: #ddd;
+  transition: color 0.2s;
+}
+
+.star.active {
+  color: #ffd700;
+}
+
+#starRating .interactive-star:hover {
+  color: #ffd700;
+}
+
+.review-item .rating .star {
+  cursor: default;
+  color: #ddd;
+}
+
+.review-item .rating .star.active {
+  color: #ffd700;
 }
 
 .to-cart {
@@ -239,16 +283,17 @@ main {
   color: #ffffff;
   font-size: 2vw;
   font-weight: 700;
-  background-color: #181818;
+  background-color: #7c5409;
   border: none;
   border-radius: 1vh;
   width: 16.2vw;
   height: 7vh;
   margin: 10vh auto 0;
+  cursor: pointer;
 }
 
 .to-cart:hover {
-  background-color: rgb(49.5, 49.5, 49.5);
+  background-color: #614208;
 }
 
 .to-cart-icon {

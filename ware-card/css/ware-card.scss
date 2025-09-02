@@ -58,6 +58,7 @@ main {
 }
 
 #product-name {
+    font-size: 3.631vh;
     margin-left: 5vw;
 }
 
@@ -116,7 +117,7 @@ main {
     right: 10px;
 }
 
-.asd {
+.switch-el {
     display: block;
     z-index: 11;
 }
@@ -146,128 +147,171 @@ main {
 }
 
 .reviews-wrapper {
-    max-width: 100%;
-    height: auto;
-    margin: 0;
-    background-color: v.$reviews-wrapper-bg;
-    border-radius: 15px;
-    padding: 20px;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  background-color: v.$reviews-wrapper-bg;
+  border-radius: 15px;
+  padding: 20px;
 }
 
-
 .reviews-header {
-    color: v.$text-color-def;
-    font-size: 24px;
-    font-weight: bold;
-    margin-bottom: 20px;
-    text-align: left;
+  color: v.$text-color-def; 
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: left;
 }
 
 .reviews-list {
-    margin-bottom: 30px;
+  margin-bottom: 30px;
 }
 
 .review-item {
-    background-color: #FFFDFA;
-    border-radius: 12px;
-    padding: 15px;
-    margin-bottom: 10px;
-    display: flex;
-    align-items: flex-start;
-    gap: 15px;
+  background-color: #FFFDFA;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
 }
 
 .review-content {
-    flex: 1;
+  flex: 1;
 }
 
 .reviewer-name {
-    font-weight: bold;
-    color: v.$text-color-def;
-    margin-bottom: 5px;
-    font-size: 16px;
+  font-weight: bold;
+  color: v.$text-color-def;
+  margin-bottom: 5px;
+  font-size: 16px;
 }
 
 .review-text {
-    color: v.$review-color;
-    line-height: 1.4;
-    font-size: 15px;
+  color: v.$text-color-def;
+  line-height: 1.4;
+  font-size: 15px;
 }
 
 .add-review-section {
-    background-color: v.$review-bg;
-    border-radius: 12px;
-    padding: 15px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
+  background-color: v.$review-bg; 
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 
 .input-area {
-    flex: 1;
+  flex: 1;
 }
 
 .review-input {
-    width: 100%;
-    border: none;
-    background: transparent;
-    font-size: 15px;
-    color: v.$write-review-color;
-    outline: none;
-    font-family: inherit;
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: #666;
+  outline: none;
+  font-family: inherit;
 }
 
 .review-input::placeholder {
-    color: v.$write-review-color;
+  color: #666;
 }
 
 .submit-btn {
-    background-color: v.$write-review-color;
-    color: v.$btn-color;
-    border: none;
-    padding: 8px 16px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 14px;
-    transition: background-color 0.2s;
+  background-color: #666;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
 }
 
 .submit-btn:hover {
-    background-color: darken(v.$write-review-color, 20%);
+  background-color: #555;
+}
+
+.rating-section {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.rating-label {
+  color: #6b5d4f;
+  font-size: 14px;
+  align-content: center;
+  margin-right: 3px;
+}
+
+.star-rating {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+  align-content: center;
+  cursor: pointer;
+}
+
+.star {
+  font-size: 20px;
+  color: #ddd;
+  transition: color 0.2s;
+}
+
+.star.active {
+  color: #ffd700;
+}
+
+#starRating .interactive-star:hover {
+  color: #ffd700;
+}
+
+.review-item .rating .star {
+  cursor: default;
+  color: #ddd;
+}
+
+.review-item .rating .star.active {
+  color: #ffd700;
 }
 
 .to-cart {
-    display: flex;
-    align-items: center;
-    color: #ffffff;
-    font-size: 2vw;
-    font-weight: 700;
-    background-color: v.$to-cart-bg;
-    border: none;
-    border-radius: 1vh;
-    width: 16.2vw;
-    height: 7vh;
-    margin: 10vh auto 0;
+  display: flex;
+  align-items: center;
+  color: v.$btn-color;
+  font-size: 2vw;
+  font-weight: 700;
+  background-color: v.$cta-bg;
+  border: none;
+  border-radius: 1vh;
+  width: 16.2vw;
+  height: 7vh;
+  margin: 10vh auto 0;
+  cursor: pointer;
 }
 
 .to-cart:hover {
-    background-color: lighten(v.$to-cart-bg, 10%);
+  background-color: v.$cta-hover-bg;
 }
 
 .to-cart-icon {
-    @include m.adaptive-img(5vh);
-    margin: 0 1vw 0 1vw;
+  @include m.adaptive-img(5vh);
+  margin: 0 1vw 0 1vw;
 }
 
 .sending {
-    display: flex;
-    flex-direction: column;
-    width: 70%;
-    height: auto;
-    background-color: v.$sending-bg;
-    margin-left: 17%;
-    padding: 15px 0 15px 0;
-    border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  height: auto;
+  background-color: v.$sending-bg;
+  margin-left: 17%;
+  padding: 15px 0 15px 0;
+  border-radius: 15px;
 }
 
 .sending-header {
